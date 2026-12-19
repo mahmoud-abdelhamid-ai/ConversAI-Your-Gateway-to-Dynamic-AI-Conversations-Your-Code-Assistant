@@ -24,7 +24,7 @@ Ensure you have the following installed:
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone  https://github.com/0Xuser100/ConversAI-Your-Gateway-to-Dynamic-AI-Conversations-Your-Code-Assistant.git
+   git clone  https://github.com/mahmoud-abdelhamid-ai/ConversAI-Your-Gateway-to-Dynamic-AI-Conversations-Your-Code-Assistant.git
    cd ConversAI-Your-Gateway-to-Dynamic-AI-Conversations-Your-Code-Assistant
    ```
 2. Install dependencies:
